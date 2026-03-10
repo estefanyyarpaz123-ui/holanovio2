@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>A Love Adventure</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="menu">
+
+<h1 class="title">A LOVE ADVENTURE</h1>
+
+<button onclick="showIntro()">Introduction</button>
+<button onclick="startGame()">START</button>
+
+</div>
+
+
+<div id="intro" class="hidden">
+
+<h2>Introduction</h2>
+
+<p id="introText"></p>
+
+<button onclick="backMenu()">Back</button>
+
+</div>
+
+
+<div id="gameArea" class="hidden">
+
+<h2 id="levelTitle">LEVEL 1</h2>
+
+<canvas id="canvas"></canvas>
+
+<p id="score">Score: 0</p>
+
+</div>
+
+
+<div id="loseScreen" class="hidden">
+
+<h2>You Lost 💔</h2>
+
+<button onclick="restart()">Try Again</button>
+
+</div>
+
+
+<div id="finalScene" class="hidden">
+
+<h2>You reached the princess 👑</h2>
+
+<img src="images/princess.png" width="120">
+
+<p>Our adventure continues ❤️</p>
+
+<button onclick="showReward()">Reward 🎁</button>
+
+<button onclick="restart()">Play Again</button>
+
+</div>
+
+
+<div id="rewardScreen" class="hidden">
+
+<h2>Your Reward ❤️</h2>
+
+<img src="images/imagen2.png" width="300">
+
+<br><br>
+
+<button onclick="restart()">Play Again</button>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+
+</html>
